@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frost Field"
+  short_description: "Link a half-arena field to freeze and shatter events"
+  default_prompt: "Use $verdant-frost-field to put frost on the opposing half and send out a wave only when ice breaks."

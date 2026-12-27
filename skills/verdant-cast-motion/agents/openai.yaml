@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cast and Recoil"
+  short_description: "Align hand gestures, cloth lag and grounded recoil"
+  default_prompt: "Use $verdant-cast-motion to align a two-arm cast with three impacts and keep the target grounded."

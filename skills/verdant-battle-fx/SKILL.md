@@ -1,6 +1,6 @@
 ---
 name: verdant-battle-fx
-description: "Build or review game VFX for directional water, light and ice shields, persistent fractures, projectile salvos and field reactions. Use for WebGL or Three.js combat, effect timing, replay bugs, hit feedback, 护盾、受击、破盾、冰晶齐射、多段技能、领域联动. Includes a portable hit-trace validator."
+description: "Build and review directional water, light and ice shields in WebGL or Three.js. Use for local ripples, particle fronts, cumulative fracture, shield overflow, contact replay, 水纹盾、粒子光盾、冰盾、裂痕、破盾、护盾受击. Includes a portable hit-trace validator."
 ---
 
 # Verdant Battle FX
@@ -22,9 +22,9 @@ Start from one visible cause and its consequence. For example, the last projecti
 - When adding a field, separate its owner, area and lifetime from individual hit effects. Verify entry, a real interaction, replacement and cleanup.
 - For an art review, show matched images or a short replay. State what was actually seen and what remains untested.
 
-If a project exports a compatible trace, run `node scripts/check-trace.mjs path/to/trace.json` from this skill directory. It needs Node.js and no packages. It checks the timing and ledger for one target. Examine the actual rendered result separately.
+From this skill directory run `node scripts/check-trace.mjs references/storm.json`. The sample checks 16 hits on one shield. Replace the last argument with your own trace. This needs Node.js and no packages. Examine the actual rendered result separately.
 
 ## Example requests
 
 - “Use $verdant-battle-fx to make the fourth hit break the ice from the actual point of impact. Keep the first three cracks visible.”
-- “用 $verdant-battle-fx 检查四轮齐射。每轮同时发射四枚，落点可以错开。暂停拖动时不能重复扣血或播放受击音效。”
+- “用 $verdant-battle-fx 改冰盾，前三次命中的裂口都要保留，第四次从实际落点崩开。回看不能重复扣血。”

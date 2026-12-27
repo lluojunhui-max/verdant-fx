@@ -2,11 +2,12 @@
   "name": "verdant-fx",
   "version": "1.0.0",
   "private": true,
-  "description": "Three distinct impact shields and a replayable multi-hit ability from Verdant Duel",
+  "description": "Five reusable game VFX skills, interactive Three.js studies and deterministic combat timing from Verdant Duel",
   "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
+    "pack:skills": "python pack_skills.py",
     "test": "node --test tests/*.test.mjs",
     "trace": "node skills/verdant-battle-fx/scripts/check-trace.mjs examples/storm.json"
   },

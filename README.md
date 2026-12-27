@@ -1,10 +1,22 @@
 # Verdant FX
 
-**One attack, three shields.** Freeze the action and switch materials at the same instant. Water carries the impact outward, light sheds particles, and ice remembers every crack.
+**One attack, three shields.** Pause the hit, switch materials and see how water, light and ice break. Five portable Agent Skills turn the techniques behind *Verdant Duel* into code you can try in your own game.
+
+**[Download the offline 3D demo](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html)** · **[Get all 5 skills](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-skills.zip)** · [中文说明](README.zh-CN.md) · [Game trailer](https://x.com/MRLUOLUO2/status/2137249447155573132)
 
 [![Water ripples, light particles and ice fractures reacting to the same four hits](docs/shields.webp)](docs/shields.webp)
 
-**[Download the offline demo](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html)** · [中文说明](README.zh-CN.md) · [Agent Skill](skills/verdant-battle-fx/SKILL.md) · [Game trailer](https://x.com/MRLUOLUO2/status/2137249447155573132)
+## Pick a technique
+
+| Skill and guide | What you can try | Working code | Download |
+| --- | --- | --- | --- |
+| [Impact shields](skills/verdant-battle-fx/SKILL.md) | Keep the first three cracks and break the ice from the fourth hit | [Shader adapter](src/shield.js) · [Trace check](skills/verdant-battle-fx/scripts/check-trace.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-battle-fx.zip) |
+| [Crystal salvos](skills/verdant-salvos/SKILL.md) | Fire four at once, four times. Count every contact even after a long frame | [Planner](skills/verdant-salvos/scripts/salvo.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-salvos.zip) |
+| [Frost field](skills/verdant-frost-field/SKILL.md) | Freeze one half of the board. Pull inward on freeze and send a wave outward on break | [Sampler](skills/verdant-frost-field/scripts/field.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-frost-field.zip) |
+| [Layered stages](skills/verdant-stage-blend/SKILL.md) | Eclipse the arena, then reveal the frost below if the spell is still active | [Mixer](skills/verdant-stage-blend/scripts/blend.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-stage-blend.zip) |
+| [Cast and recoil](skills/verdant-cast-motion/SKILL.md) | Lead with one sleeve, release with the hand, then absorb three hits through the target's base | [Joint curves](skills/verdant-cast-motion/scripts/cast.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-cast-motion.zip) |
+
+Each ZIP contains a guide, agent metadata, executable example or validator and MIT license. The 3D demo covers shields and salvos. The other three examples return field samples, lighting weights and joint transforms you can connect to your renderer.
 
 These effects grew out of *Verdant Duel*, a turn-based game we rebuilt in 3D. Early on, the shield would light up everywhere. From the other side of the arena it was hard to tell where a shot landed. We started tracking the exact surface contact, then asked what each material would do with that point.
 
@@ -40,15 +52,23 @@ console.log(sample(skill, 1.08).remaining)  // 0
 player.seek(0.42)           // Reconstructs the view silently
 ```
 
-Use the combat resolver as the authority for HP and target choices. The demo illustrates fixed budgets. The original [crystal planner](src/fx/orbit-storm.js) also handles per-target defenses, overflow and removing defeated targets from the remaining pool. The [renderer adapter](src/shield.js) turns contacts into persistent or transient material state. [The stage](src/stage.js) shows where to capture the background for refraction.
+Use the combat resolver as the authority for HP and target choices. The demo illustrates fixed budgets. The [crystal planner](skills/verdant-salvos/scripts/salvo.mjs) also handles per-target defenses, overflow and removing defeated targets from the remaining pool. The [renderer adapter](src/shield.js) turns contacts into persistent or transient material state. [The stage](src/stage.js) shows where to capture the background for refraction.
 
-## Use the Skill
+## Run a skill
 
-Copy [skills/verdant-battle-fx](skills/verdant-battle-fx) as one directory into your agent's skills folder. The guide, recipes and Node validator are portable. The full rendering code stays in this repository.
+Unzip a download and place the chosen `verdant-*` folder in your agent's skills directory. Keep `SKILL.md` at the top of each skill. For a project using Codex, the layout is `.agents/skills/verdant-salvos/SKILL.md`. Keep the adjacent `scripts` and `agents` directories with it. The full Three.js renderer lives in [src](src).
 
-> Use $verdant-battle-fx to make the fourth impact break my ice shield at the contact point. Keep the first three cracks visible and preserve total damage when splitting attacks.
+> Use $verdant-salvos to split my attack into four bursts of four. Preserve total damage. Use $verdant-battle-fx to make the last projectile break my shield at the point of contact.
 
-To follow the method without an agent, start with [material recipes](skills/verdant-battle-fx/references/materials.md) and [hit timing](skills/verdant-battle-fx/references/events.md).
+Without an agent, read the [material recipes](skills/verdant-battle-fx/references/materials.md) or run these from the repository root with Node.js 22+. The five examples have no package dependencies.
+
+```sh
+node skills/verdant-battle-fx/scripts/check-trace.mjs skills/verdant-battle-fx/references/storm.json
+node skills/verdant-salvos/scripts/example.mjs
+node skills/verdant-frost-field/scripts/example.mjs
+node skills/verdant-stage-blend/scripts/example.mjs
+node skills/verdant-cast-motion/scripts/example.mjs
+```
 
 ## Build and test
 
@@ -61,7 +81,7 @@ npm run trace
 npm run build
 ```
 
-The build writes `docs/index.html`. Tests cover contact order at several frame rates, a missed frame spanning multiple hits, exact damage budgets, shield overflow, replay, and fracture geometry. The trace check accepts a [single-target example](examples/storm.json).
+The build writes `docs/index.html`. Tests cover contact order at several frame rates, a missed frame spanning multiple hits, exact damage budgets, shield overflow, replay, fracture geometry, mirrored fields, interrupted stages and gesture timing. The trace check accepts a [single-target example](examples/storm.json). To regenerate the portable ZIPs, run `python pack_skills.py` with Python 3.
 
 The demo uses a stationary, axis-aligned shield and a single camera. For moving targets, keep the contact in local coordinates and transform it with the target each frame. The viewer includes no game accounts, multiplayer server, character assets or soundtrack.
 

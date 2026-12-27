@@ -1,4 +1,4 @@
 interface:
-  display_name: "Verdant Battle FX"
-  short_description: "Build and test event-driven battle effects"
-  default_prompt: "Use $verdant-battle-fx to add a replayable multi-hit skill with linked shield reactions."
+  display_name: "Impact Shields"
+  short_description: "Design directional water, light and ice shield breaks"
+  default_prompt: "Use $verdant-battle-fx to make each impact leave a local crack and break the ice from the final hit."

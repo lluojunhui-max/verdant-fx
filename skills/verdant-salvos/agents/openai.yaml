@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crystal Salvos"
+  short_description: "Time shared launches and sixteen distinct impacts"
+  default_prompt: "Use $verdant-salvos to split an attack into four bursts of four without changing its total damage."

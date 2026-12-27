@@ -1,4 +1,5 @@
 * text=auto eol=lf
 *.webp binary
+*.zip binary
 docs/index.html linguist-generated=true
 docs/shields.webp linguist-generated=true

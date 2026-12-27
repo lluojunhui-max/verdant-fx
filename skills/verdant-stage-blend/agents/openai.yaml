@@ -1,0 +1,4 @@
+interface:
+  display_name: "Layered Stages"
+  short_description: "Blend overlapping domains and restore arena lighting"
+  default_prompt: "Use $verdant-stage-blend to interrupt an active frost stage with an eclipse and restore the correct lighting on exit."
