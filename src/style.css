@@ -204,6 +204,7 @@ h1 svg {
   border-radius: 40px;
   font-size: 14px;
   min-width: 61px;
+  white-space: nowrap;
 }
 #audio[aria-pressed='true'] {
   color: var(--cream);
