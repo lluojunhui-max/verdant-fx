@@ -2,9 +2,9 @@
 
 **One attack, three shields.** Pause the hit, switch materials and see how water, light and ice break. Five portable Agent Skills turn the techniques behind *Verdant Duel* into code you can try in your own game.
 
-**[Download the offline 3D demo](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html)** · **[Get all 5 skills](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-skills.zip)** · [中文说明](README.zh-CN.md) · [Game trailer](https://x.com/MRLUOLUO2/status/2137249447155573132)
+**[Try it in your browser](https://lluojunhui-max.github.io/verdant-fx/)** · **[Get all 5 skills](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-skills.zip)** · [日本語](README.ja.md) · [中文说明](README.zh-CN.md) · [Offline demo](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html)
 
-[![Water ripples, light particles and ice fractures reacting to the same four hits](docs/shields.webp)](docs/shields.webp)
+[![Water ripples, light particles and ice fractures reacting to the same four hits](docs/shields.webp)](https://lluojunhui-max.github.io/verdant-fx/)
 
 ## Pick a technique
 
@@ -22,7 +22,7 @@ These effects grew out of *Verdant Duel*, a turn-based game we rebuilt in 3D. Ea
 
 ## Try a controlled comparison
 
-Open the downloaded **index.html** in a WebGL 2 browser. The file includes Three.js, shaders and a procedural lotus. It runs offline. Switch English and Chinese in the top right.
+Open the [live demo](https://lluojunhui-max.github.io/verdant-fx/) or the downloaded **index.html** in a WebGL 2 browser. The file includes Three.js, shaders and a procedural lotus. It runs offline. Switch English and Chinese in the top right.
 
 1. Choose **Cascade**. Pause at **3.72 s**. The first three hits have landed. Switch between Water, Light and Ice without moving the timeline.
 2. Set speed to **0.25×** and advance past **4.33 s**. Watch where the last projectile touches the shell and where the break starts.

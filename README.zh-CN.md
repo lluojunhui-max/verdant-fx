@@ -2,11 +2,11 @@
 
 **同样四发打在水盾、光盾和冰盾上，哪一帧开始破？** 拖动时间轴就能比较。这里还整理了五套能独立下载的 Skill，每套都配有可运行的代码。
 
-**[下载离线 3D 演示](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html)** · **[打包下载五套 Skill](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-skills.zip)** · [English](README.md) · [游戏实机预告](https://x.com/MRLUOLUO2/status/2137249447155573132)
+**[在线试一试](https://lluojunhui-max.github.io/verdant-fx/)** · **[打包下载五套 Skill](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-skills.zip)** · [日本語](README.ja.md) · [English](README.md) · [下载离线演示](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html)
 
 最早做盾时，每次攻击都会把整个罩子点亮。战斗里一旦连发，就看不清哪一下打中了哪里。后来我们把每发炮弹接触盾面的时间、位置和方向记下来，让水、光、冰分别做出自己的反应。
 
-![同样的四次命中，依次作用于水纹盾、粒子光盾和冰盾](docs/shields.webp)
+[![同样的四次命中，依次作用于水纹盾、粒子光盾和冰盾](docs/shields.webp)](https://lluojunhui-max.github.io/verdant-fx/)
 
 ## 挑一个想做的效果
 
@@ -22,7 +22,7 @@
 
 ## 怎么看出差别
 
-下载并打开 `index.html`。使用支持 WebGL 2 的浏览器即可，右上角可切换语言和受击声。页面中的花朵、夜景和粒子都由代码生成。
+[直接在线打开](https://lluojunhui-max.github.io/verdant-fx/)，也可以下载 `index.html` 离线运行。使用支持 WebGL 2 的浏览器即可，右上角可切换语言和受击声。页面中的花朵、夜景和粒子都由代码生成。
 
 1. 选 **四连击**，把进度拖到 **3.72 秒**。这时已经打了三下。来回切换三种材质，时间轴会停在同一位置。
 2. 调到 **0.25 倍速**，从 **4.33 秒**前开始播放。看最后一发接触盾面的位置，再看裂纹从哪里展开。
