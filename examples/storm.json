@@ -1,0 +1,307 @@
+{
+  "budget": 1600,
+  "shield": 1600,
+  "cues": [
+    {
+      "at": 0,
+      "type": "cast"
+    },
+    {
+      "at": 0.59,
+      "type": "release",
+      "salvo": 0
+    },
+    {
+      "type": "contact",
+      "at": 0.97,
+      "i": 0,
+      "salvo": 0,
+      "launch": 0.59,
+      "normal": [
+        -0.5672355459295528,
+        0.3503598430578408,
+        0.7453132333499033
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 1500,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 1.005,
+      "i": 1,
+      "salvo": 0,
+      "launch": 0.59,
+      "normal": [
+        -0.7703598430578408,
+        0.43276445407044717,
+        0.46825275172390257
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 1400,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 1.038,
+      "i": 2,
+      "salvo": 0,
+      "launch": 0.59,
+      "normal": [
+        -0.8527644540704472,
+        0.22964015694215917,
+        0.4691035964406079
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 1300,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 1.074,
+      "i": 3,
+      "salvo": 0,
+      "launch": 0.59,
+      "normal": [
+        -0.6496401569421592,
+        0.14723554592955282,
+        0.7458480813831951
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 1200,
+      "breaks": false
+    },
+    {
+      "at": 1.7830000000000004,
+      "type": "release",
+      "salvo": 1
+    },
+    {
+      "type": "contact",
+      "at": 2.1630000000000003,
+      "i": 4,
+      "salvo": 1,
+      "launch": 1.7830000000000004,
+      "normal": [
+        0.41634490714953737,
+        0.7927447081482113,
+        0.4452109005781984
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 1100,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 2.198,
+      "i": 5,
+      "salvo": 1,
+      "launch": 1.7830000000000004,
+      "normal": [
+        0.2372552918517887,
+        0.6663449071495373,
+        0.706890650103817
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 1000,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 2.231,
+      "i": 6,
+      "salvo": 1,
+      "launch": 1.7830000000000004,
+      "normal": [
+        0.36365509285046266,
+        0.48725529185178873,
+        0.7939378149492248
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 900,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 2.2670000000000003,
+      "i": 7,
+      "salvo": 1,
+      "launch": 1.7830000000000004,
+      "normal": [
+        0.5427447081482113,
+        0.6136550928504627,
+        0.5734593349103342
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 800,
+      "breaks": false
+    },
+    {
+      "at": 2.8950000000000005,
+      "type": "release",
+      "salvo": 2
+    },
+    {
+      "type": "contact",
+      "at": 3.2750000000000004,
+      "i": 8,
+      "salvo": 2,
+      "launch": 2.8950000000000005,
+      "normal": [
+        -0.32429602590889306,
+        -0.37530320701457154,
+        0.868319981564559
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 700,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 3.3100000000000005,
+      "i": 9,
+      "salvo": 2,
+      "launch": 2.8950000000000005,
+      "normal": [
+        -0.3146967929854284,
+        -0.594296025908893,
+        0.7401203699896274
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 600,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 3.343,
+      "i": 10,
+      "salvo": 2,
+      "launch": 2.8950000000000005,
+      "normal": [
+        -0.09570397409110716,
+        -0.5846967929854286,
+        0.8055869969256725
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 500,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 3.3790000000000004,
+      "i": 11,
+      "salvo": 2,
+      "launch": 2.8950000000000005,
+      "normal": [
+        -0.10530320701457116,
+        -0.36570397409110733,
+        0.9247550150858427
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 400,
+      "breaks": false
+    },
+    {
+      "at": 3.9510000000000005,
+      "type": "release",
+      "salvo": 3
+    },
+    {
+      "type": "contact",
+      "at": 4.331,
+      "i": 12,
+      "salvo": 3,
+      "launch": 3.9510000000000005,
+      "normal": [
+        0.35014628015018345,
+        -0.01960887081415853,
+        0.9364897621877043
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 300,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 4.3660000000000005,
+      "i": 13,
+      "salvo": 3,
+      "launch": 3.9510000000000005,
+      "normal": [
+        0.5396088708141588,
+        -0.12985371984981647,
+        0.831841498111169
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 200,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 4.399,
+      "i": 14,
+      "salvo": 3,
+      "launch": 3.9510000000000005,
+      "normal": [
+        0.6498537198498165,
+        0.05960887081415851,
+        0.7577182360994206
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 100,
+      "breaks": false
+    },
+    {
+      "type": "contact",
+      "at": 4.4350000000000005,
+      "i": 15,
+      "salvo": 3,
+      "launch": 3.9510000000000005,
+      "normal": [
+        0.46039112918584174,
+        0.16985371984981662,
+        0.8713149384810097
+      ],
+      "damage": 100,
+      "absorbed": 100,
+      "direct": 0,
+      "remaining": 0,
+      "breaks": true
+    },
+    {
+      "type": "break",
+      "at": 4.4350000000000005,
+      "i": 15
+    }
+  ]
+}

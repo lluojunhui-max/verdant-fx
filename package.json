@@ -1,0 +1,16 @@
+{
+  "name": "verdant-fx",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Three distinct impact shields and a replayable multi-hit ability from Verdant Duel",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "trace": "node skills/verdant-battle-fx/scripts/check-trace.mjs examples/storm.json"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
