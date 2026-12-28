@@ -2,7 +2,7 @@
 
 氷の盾にヒビを入れてみたら、最初は表面に線を引いただけに見えました。そこで氷を68枚のパーツに分け、実際に当たった場所からヒビが広がるようにしました。4発目で砕ける瞬間を、水や光の盾と見比べてみてください。
 
-**[ブラウザで試す](https://lluojunhui-max.github.io/verdant-fx/?lang=ja)** · **[スキル5つをまとめて入手](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-skills.zip)** · [English](README.md) · [中文说明](README.zh-CN.md) · [オフライン版](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html) · [20秒の制作動画を見る](https://x.com/MRLUOLUO2/status/2137262231943520695)
+**[ブラウザで試す](https://lluojunhui-max.github.io/verdant-fx/?lang=ja)** · **[スキル5つをまとめて入手](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-skills.zip)** · [English](README.md) · [中文说明](README.zh-CN.md) · [オフライン版](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html) · [20秒の制作動画を見る](https://x.com/MRLUOLUO2/status/2137262231943520695)
 
 [![同じ4発を水、光、氷の盾に当てたときの違い](docs/shields.webp)](https://lluojunhui-max.github.io/verdant-fx/?lang=ja)
 
@@ -16,11 +16,11 @@
 
 | ガイド | サンプルでわかること | 入手 |
 | --- | --- | --- |
-| [水・光・氷の盾](skills/verdant-battle-fx/SKILL.md) | 着弾点を記録し、波紋や光の粒、氷のヒビを重ねる。最後の一撃で一度だけ壊す | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-battle-fx.zip) |
-| [氷の一斉射撃](skills/verdant-salvos/SKILL.md) | 4発を同時に放ち、着弾を少しずつずらす。処理が重いフレームでも16発の合計ダメージを保つ | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-salvos.zip) |
-| [氷の領域](skills/verdant-frost-field/SKILL.md) | 敵側だけを凍らせる。凍結時には内側へ、砕ける瞬間には外側へ波を送る | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-frost-field.zip) |
-| [ステージの切り替え](skills/verdant-stage-blend/SKILL.md) | 黒い太陽が消えたとき、まだ有効な氷のステージに戻す | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-stage-blend.zip) |
-| [詠唱と被弾モーション](skills/verdant-cast-motion/SKILL.md) | 袖の動きに時間差を付け、着弾に合わせて体を沈ませてから戻す | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-cast-motion.zip) |
+| [水・光・氷の盾](skills/verdant-battle-fx/SKILL.md) | 着弾点を記録し、波紋や光の粒、氷のヒビを重ねる。最後の一撃で一度だけ壊す | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-battle-fx.zip) |
+| [氷の一斉射撃](skills/verdant-salvos/SKILL.md) | 4発を同時に放ち、着弾を少しずつずらす。処理が重いフレームでも16発の合計ダメージを保つ | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-salvos.zip) |
+| [氷の領域](skills/verdant-frost-field/SKILL.md) | 敵側だけを凍らせる。凍結時には内側へ、砕ける瞬間には外側へ波を送る | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-frost-field.zip) |
+| [ステージの切り替え](skills/verdant-stage-blend/SKILL.md) | 黒い太陽が消えたとき、まだ有効な氷のステージに戻す | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-stage-blend.zip) |
+| [詠唱と被弾モーション](skills/verdant-cast-motion/SKILL.md) | 袖の動きに時間差を付け、着弾に合わせて体を沈ませてから戻す | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-cast-motion.zip) |
 
 ZIPを解凍し、使いたい `verdant-*` フォルダをそのままエージェントのスキル用ディレクトリに置きます。Codexなら、プロジェクト内の `.agents/skills/verdant-salvos/SKILL.md` が一例です。スキルを組み合わせたいときは、次のように頼めます。
 

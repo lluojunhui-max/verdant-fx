@@ -2,7 +2,7 @@
 
 **One attack, three shields.** Pause the hit, switch materials and see how water, light and ice break. Five portable Agent Skills turn the techniques behind *Verdant Duel* into code you can try in your own game.
 
-**[Try it in your browser](https://lluojunhui-max.github.io/verdant-fx/?lang=en)** · **[Get all 5 skills](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-skills.zip)** · [日本語](README.ja.md) · [中文说明](README.zh-CN.md) · [Offline demo](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html) · [Watch the 20s dev clip](https://x.com/MRLUOLUO2/status/2137262231943520695)
+**[Try it in your browser](https://lluojunhui-max.github.io/verdant-fx/?lang=en)** · **[Get all 5 skills](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-skills.zip)** · [日本語](README.ja.md) · [中文说明](README.zh-CN.md) · [Offline demo](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/docs/index.html) · [Watch the 20s dev clip](https://x.com/MRLUOLUO2/status/2137262231943520695)
 
 [![Water ripples, light particles and ice fractures reacting to the same four hits](docs/shields.webp)](https://lluojunhui-max.github.io/verdant-fx/?lang=en)
 
@@ -10,11 +10,11 @@
 
 | Skill and guide | What you can try | Working code | Download |
 | --- | --- | --- | --- |
-| [Impact shields](skills/verdant-battle-fx/SKILL.md) | Keep the first three cracks and break the ice from the fourth hit | [Shader adapter](src/shield.js) · [Trace check](skills/verdant-battle-fx/scripts/check-trace.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-battle-fx.zip) |
-| [Crystal salvos](skills/verdant-salvos/SKILL.md) | Fire four at once, four times. Count every contact even after a long frame | [Planner](skills/verdant-salvos/scripts/salvo.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-salvos.zip) |
-| [Frost field](skills/verdant-frost-field/SKILL.md) | Freeze one half of the board. Pull inward on freeze and send a wave outward on break | [Sampler](skills/verdant-frost-field/scripts/field.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-frost-field.zip) |
-| [Layered stages](skills/verdant-stage-blend/SKILL.md) | Eclipse the arena, then reveal the frost below if the spell is still active | [Mixer](skills/verdant-stage-blend/scripts/blend.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-stage-blend.zip) |
-| [Cast and recoil](skills/verdant-cast-motion/SKILL.md) | Lead with one sleeve, release with the hand, then absorb three hits through the target's base | [Joint curves](skills/verdant-cast-motion/scripts/cast.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/raw/refs/heads/main/downloads/verdant-cast-motion.zip) |
+| [Impact shields](skills/verdant-battle-fx/SKILL.md) | Keep the first three cracks and break the ice from the fourth hit | [Shader adapter](src/shield.js) · [Trace check](skills/verdant-battle-fx/scripts/check-trace.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-battle-fx.zip) |
+| [Crystal salvos](skills/verdant-salvos/SKILL.md) | Fire four at once, four times. Count every contact even after a long frame | [Planner](skills/verdant-salvos/scripts/salvo.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-salvos.zip) |
+| [Frost field](skills/verdant-frost-field/SKILL.md) | Freeze one half of the board. Pull inward on freeze and send a wave outward on break | [Sampler](skills/verdant-frost-field/scripts/field.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-frost-field.zip) |
+| [Layered stages](skills/verdant-stage-blend/SKILL.md) | Eclipse the arena, then reveal the frost below if the spell is still active | [Mixer](skills/verdant-stage-blend/scripts/blend.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-stage-blend.zip) |
+| [Cast and recoil](skills/verdant-cast-motion/SKILL.md) | Lead with one sleeve, release with the hand, then absorb three hits through the target's base | [Joint curves](skills/verdant-cast-motion/scripts/cast.mjs) | [ZIP](https://github.com/lluojunhui-max/verdant-fx/releases/latest/download/verdant-cast-motion.zip) |
 
 Each ZIP contains a guide, agent metadata, executable example or validator and MIT license. The 3D demo covers shields and salvos. The other three examples return field samples, lighting weights and joint transforms you can connect to your renderer.
 
